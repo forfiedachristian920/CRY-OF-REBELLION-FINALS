@@ -3,7 +3,7 @@ const contentMusic = document.getElementById("contentMusic");
 
 // HOMEPAGE MUSIC
 if (homeMusic) {
-    homeMusic.volume = 0.3;
+    homeMusic.volume = 1;
 
     // Ang transitions.js ang humahawak sa click ng Tuklasin (hindi tumatakbo ang onclick),
     // kaya dito na itinatakda: pagbisita sa HOME = bagong simula ng content music.
